@@ -1,0 +1,1744 @@
+[
+  {
+    "name": "Farmers Welfare Department",
+    "type": "Department",
+    "description": "Department responsible for welfare schemes for farmers.",
+    "chunk_ids": [
+      "chunk-0000"
+    ]
+  },
+  {
+    "name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "type": "Scheme",
+    "description": "A scheme aimed at generating employment for unemployed youth.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0031"
+    ]
+  },
+  {
+    "name": "Farmers",
+    "type": "BeneficiaryGroup",
+    "description": "The beneficiaries of the Distribution of manually operated Plant Protection Equipment scheme.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0001",
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0006",
+      "chunk-0007",
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0010",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0013",
+      "chunk-0015",
+      "chunk-0016",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0020",
+      "chunk-0022",
+      "chunk-0024",
+      "chunk-0026",
+      "chunk-0027",
+      "chunk-0029",
+      "chunk-0032",
+      "chunk-0034",
+      "chunk-0035",
+      "chunk-0036",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0039",
+      "chunk-0041",
+      "chunk-0047",
+      "chunk-0048",
+      "chunk-0050",
+      "chunk-0052",
+      "chunk-0054",
+      "chunk-0056",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Training to Farmers",
+    "type": "Scheme",
+    "description": "A scheme providing training to farmers with a funding pattern of Rs.300 per farmer for 2 days.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0004"
+    ]
+  },
+  {
+    "name": "Production of Foundation and Certified Seeds",
+    "type": "Scheme",
+    "description": "Scheme for farmers producing and supplying Foundation and Certified Class seeds.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0005"
+    ]
+  },
+  {
+    "name": "Distribution of Nuclear Poly Hedrosis Virus",
+    "type": "Scheme",
+    "description": "A scheme providing subsidy for farmers raising seed farms with Pulses crop.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0006"
+    ]
+  },
+  {
+    "name": "Distribution of Rhizobium Packets - Oilseeds",
+    "type": "Scheme",
+    "description": "A scheme providing a subsidy for the distribution of Rhizobium packets for oilseeds.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0007"
+    ]
+  },
+  {
+    "name": "Livelihood activities for asset less persons-2012",
+    "type": "Scheme",
+    "description": "Loan assistance to Income Generation activities and Revolving Fund to Self Help Groups.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0008"
+    ]
+  },
+  {
+    "name": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "type": "Scheme",
+    "description": "Provides incentives for infrastructure development outside a radius of 30 kms from Chennai City Centre.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0009"
+    ]
+  },
+  {
+    "name": "Production of Foundation Seeds",
+    "type": "Scheme",
+    "description": "A scheme providing subsidy for farmers raising seed farms with Pulses crop.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0010"
+    ]
+  },
+  {
+    "name": "Distribution of Gypsum",
+    "type": "Scheme",
+    "description": "50% of the cost of material plus transport charges (maximum ` 750/- per ha.)",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0011",
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "Distribution of manually operated Plant Protection Equipment",
+    "type": "Scheme",
+    "description": "A subsidy of 50% on the cost of equipment or Rs. 800/- whichever is less for farmers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0012"
+    ]
+  },
+  {
+    "name": "Pipes carrying water from source to field - Pulses ISPOM",
+    "type": "Scheme",
+    "description": "Subsidy of 50% cost or Rs.15000 for water carrying pipes upto 800m.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0013"
+    ]
+  },
+  {
+    "name": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "type": "Scheme",
+    "description": "A scheme to develop cleaner and energy efficient technologies for the manufacturing sector.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0014"
+    ]
+  },
+  {
+    "name": "Distribution of Rhizobium",
+    "type": "Scheme",
+    "description": "Subsidy scheme for farmers raising seed farms with Pulses crop.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0015"
+    ]
+  },
+  {
+    "name": "Distribution of Soil Health card",
+    "type": "Scheme",
+    "description": "Soil health card will be distributed to all the farmers who have offered the soil sample for testing by paying prescribed fee of Rs.5/- each for Macro and Micro nutrient testing.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0016"
+    ]
+  },
+  {
+    "name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "type": "Scheme",
+    "description": "Provides 50% reimbursement of stamp duty and registration charges for new Micro and Small Enterprises.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0017"
+    ]
+  },
+  {
+    "name": "Training of Farmers on Pulses Production Technologies",
+    "type": "Scheme",
+    "description": "A scheme for training farmers on pulses production technologies.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0018"
+    ]
+  },
+  {
+    "name": "Distribution of Certified seeds - Oil Seeds",
+    "type": "Scheme",
+    "description": "A scheme providing subsidy for certified oil seeds to farmers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0019"
+    ]
+  },
+  {
+    "name": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "type": "Scheme",
+    "description": "A scheme providing various agricultural benefits to farmers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "Quality Paddy seed Distribution",
+    "type": "Scheme",
+    "description": "A subsidy of 5 per kg of certified paddy seeds will be allowed in the sale price at the time of purchase in the Agricultural Extension Centers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "type": "Scheme",
+    "description": "Scheme for micro, small and medium enterprises in SIPCOT Industrial Estates.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0023"
+    ]
+  },
+  {
+    "name": "Organizing Block Demonstration through Department and also through TNAU",
+    "type": "Scheme",
+    "description": "Scheme for organizing block demonstrations for maize growing farmers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0024"
+    ]
+  },
+  {
+    "name": "Generator subsidy",
+    "type": "Scheme",
+    "description": "Subsidy for generator sets up to 125 KVA capacity.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0025"
+    ]
+  },
+  {
+    "name": "Production of Certified Seeds",
+    "type": "Scheme",
+    "description": "A subsidy scheme for farmers raising seed farms with Pulses crop.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0026"
+    ]
+  },
+  {
+    "name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "type": "Scheme",
+    "description": "An assistance of Rs.4000/- towards the cost of inputs to organize the demonstration and Rs.4000/- to cover the land with Polythene sheet per ha will be provided.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Special capital subsidy for thrust sector enterprises",
+    "type": "Scheme",
+    "description": "Subsidy for manufacturers in identified thrust sectors.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0028"
+    ]
+  },
+  {
+    "name": "Distribution of Minikits at free of cost",
+    "type": "Scheme",
+    "description": "Scheme for distributing minikits at no cost to eligible farmers.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0029"
+    ]
+  },
+  {
+    "name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "type": "Scheme",
+    "description": "A rebate scheme for stamp duty and registration charges.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0030"
+    ]
+  },
+  {
+    "name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "type": "Scheme",
+    "description": "A scheme for farmers to produce and supply seeds to the Department of Agriculture on a contract basis.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0001",
+      "chunk-0032"
+    ]
+  },
+  {
+    "name": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "type": "Scheme",
+    "description": "Scheme providing price preference for micro and small enterprises in government purchases.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0035"
+    ]
+  },
+  {
+    "name": "Farmers Training",
+    "type": "Scheme",
+    "description": "A scheme to train 50 farmers or agricultural labourers in a cluster with financial assistance of Rs. 5000 per training.",
+    "chunk_ids": [
+      "chunk-0000",
+      "chunk-0001",
+      "chunk-0036"
+    ]
+  },
+  {
+    "name": "Certified Seeds of maize",
+    "type": "Benefit",
+    "description": "Distribution of certified seeds to farmers.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Low Tension power tariff subsidy",
+    "type": "Benefit",
+    "description": "Subsidy on low tension power tariffs for farmers.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Skill Development Training Schemes",
+    "type": "Scheme",
+    "description": "Training schemes aimed at skill development.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Micro Nutrient spray",
+    "type": "Benefit",
+    "description": "Provision of micro nutrient spray for crops.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Integrated Pest Management Demonstration cum Training",
+    "type": "Scheme",
+    "description": "A lumpsum provision of Rs.17,000 is allowed towards Demonstration of 40 Ha. each and Training per Farmers Field School through cluster approach.",
+    "chunk_ids": [
+      "chunk-0001",
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "type": "Benefit",
+    "description": "Financial assistance through a credit guarantee scheme.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "type": "Benefit",
+    "description": "Financial support for technology upgrades in farming.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "type": "Benefit",
+    "description": "Financial assistance for ISO certification and research.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "type": "Scheme",
+    "description": "A scheme for promoting new crops and technologies in agriculture and allied sectors.",
+    "chunk_ids": [
+      "chunk-0001",
+      "chunk-0037"
+    ]
+  },
+  {
+    "name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "type": "Scheme",
+    "description": "Loan assistance to Income Generation activities and Revolving Fund to Self Help Groups.",
+    "chunk_ids": [
+      "chunk-0001",
+      "chunk-0050"
+    ]
+  },
+  {
+    "name": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "type": "Benefit",
+    "description": "Waiver of earnest money for tender participation.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "type": "Benefit",
+    "description": "Reservation policy for micro enterprises in industrial estates.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+    "type": "Benefit",
+    "description": "Reimbursement for hall rent for MSME exhibitions.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Subsidy on the cost of Patent Registration in India or abroad",
+    "type": "Benefit",
+    "description": "Financial support for patent registration costs.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "type": "Benefit",
+    "description": "Financial support for trademark registration costs.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Distribution of Gypsum - Oil Seeds",
+    "type": "Benefit",
+    "description": "Distribution of gypsum for oil seed farming.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Pipes carrying water from source to field",
+    "type": "Benefit",
+    "description": "Provision of pipes for irrigation.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Farmers Interest Group (FIG)",
+    "type": "BeneficiaryGroup",
+    "description": "Groups formed by farmers for mutual benefit.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Organizing Block Demonstration",
+    "type": "Scheme",
+    "description": "A scheme providing a subsidy of 50% on the cost of inputs required to layout the demonstration of 5 ha each or Rs.2000/- whichever is less.",
+    "chunk_ids": [
+      "chunk-0001",
+      "chunk-0041"
+    ]
+  },
+  {
+    "name": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "type": "Benefit",
+    "description": "Preference in government purchases for micro and small enterprises.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Distribution of Certified Seeds of Maize",
+    "type": "Benefit",
+    "description": "Distribution of certified maize seeds to farmers.",
+    "chunk_ids": [
+      "chunk-0001"
+    ]
+  },
+  {
+    "name": "Agriculture - Farmers Welfare Department",
+    "type": "Department",
+    "description": "Department responsible for the Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0006",
+      "chunk-0007",
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0010",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0013",
+      "chunk-0014",
+      "chunk-0015",
+      "chunk-0016",
+      "chunk-0017",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0020",
+      "chunk-0022",
+      "chunk-0023",
+      "chunk-0024",
+      "chunk-0025",
+      "chunk-0026",
+      "chunk-0027",
+      "chunk-0028",
+      "chunk-0029",
+      "chunk-0030",
+      "chunk-0031",
+      "chunk-0032",
+      "chunk-0035",
+      "chunk-0036",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0039",
+      "chunk-0040",
+      "chunk-0041",
+      "chunk-0042",
+      "chunk-0043",
+      "chunk-0044",
+      "chunk-0045",
+      "chunk-0046",
+      "chunk-0047",
+      "chunk-0048",
+      "chunk-0049",
+      "chunk-0050",
+      "chunk-0051",
+      "chunk-0052",
+      "chunk-0053",
+      "chunk-0054",
+      "chunk-0055",
+      "chunk-0056",
+      "chunk-0057",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Rs.300 per farmer for 2 days",
+    "type": "Benefit",
+    "description": "The financial benefit provided to farmers under the Training to Farmers scheme.",
+    "chunk_ids": [
+      "chunk-0004"
+    ]
+  },
+  {
+    "name": "Income",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criterion related to income for the Quality Paddy seed Distribution scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0006",
+      "chunk-0007",
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0013",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0020",
+      "chunk-0022",
+      "chunk-0024",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0029",
+      "chunk-0031",
+      "chunk-0035",
+      "chunk-0036",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0039",
+      "chunk-0041",
+      "chunk-0042",
+      "chunk-0044",
+      "chunk-0045",
+      "chunk-0047",
+      "chunk-0048",
+      "chunk-0049",
+      "chunk-0050",
+      "chunk-0052",
+      "chunk-0053",
+      "chunk-0054",
+      "chunk-0055",
+      "chunk-0056",
+      "chunk-0057",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Assistant Agricultural officer at the Village Level",
+    "type": "Office",
+    "description": "Where to apply for the Distribution of Rhizobium Packets - Oilseeds scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0007",
+      "chunk-0010",
+      "chunk-0013",
+      "chunk-0015",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0024",
+      "chunk-0026",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0047",
+      "chunk-0054",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "type": "Office",
+    "description": "Where to apply for the Distribution of Rhizobium Packets - Oilseeds scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0007",
+      "chunk-0010",
+      "chunk-0013",
+      "chunk-0015",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0024",
+      "chunk-0026",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0047",
+      "chunk-0054",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "The Assistant Director of Agriculture at the Block Level",
+    "type": "Office",
+    "description": "Where to apply for the Distribution of Rhizobium Packets - Oilseeds scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0007",
+      "chunk-0010",
+      "chunk-0013",
+      "chunk-0015",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0024",
+      "chunk-0026",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0047",
+      "chunk-0054",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "The Joint Director of Agriculture at the District Level",
+    "type": "Office",
+    "description": "Where to apply for the Distribution of Rhizobium Packets - Oilseeds scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0005",
+      "chunk-0007",
+      "chunk-0010",
+      "chunk-0013",
+      "chunk-0015",
+      "chunk-0018",
+      "chunk-0019",
+      "chunk-0024",
+      "chunk-0026",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0047",
+      "chunk-0054",
+      "chunk-0058",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Small/Marginal farmers",
+    "type": "BeneficiaryGroup",
+    "description": "Preference given to this group under the Distribution of Minikits scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0024",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "SC/ST farmers",
+    "type": "BeneficiaryGroup",
+    "description": "A specific group of farmers ensured 24% flow under the scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0024",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0048",
+      "chunk-0052",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Women farmers/women groups",
+    "type": "BeneficiaryGroup",
+    "description": "A specific group of farmers ensured 20% flow under the scheme.",
+    "chunk_ids": [
+      "chunk-0004",
+      "chunk-0024",
+      "chunk-0029",
+      "chunk-0039",
+      "chunk-0048",
+      "chunk-0052",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Rs.1000 per quintal",
+    "type": "Benefit",
+    "description": "Subsidy amount provided under the scheme.",
+    "chunk_ids": [
+      "chunk-0005",
+      "chunk-0059"
+    ]
+  },
+  {
+    "name": "Farmers producing and supplying Foundation and Certified Class seeds",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for the scheme.",
+    "chunk_ids": [
+      "chunk-0005"
+    ]
+  },
+  {
+    "name": "Subsidy",
+    "type": "Benefit",
+    "description": "Farmers receive a subsidy of 50% of the cost of seed or Rs. 1200 per quintal, whichever is less.",
+    "chunk_ids": [
+      "chunk-0006",
+      "chunk-0007",
+      "chunk-0008",
+      "chunk-0010",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0013",
+      "chunk-0014",
+      "chunk-0015",
+      "chunk-0016",
+      "chunk-0019",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0031",
+      "chunk-0032",
+      "chunk-0035",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0039",
+      "chunk-0041",
+      "chunk-0043",
+      "chunk-0045",
+      "chunk-0048",
+      "chunk-0050",
+      "chunk-0052",
+      "chunk-0055",
+      "chunk-0058"
+    ]
+  },
+  {
+    "name": "Assistant Agricultural officer",
+    "type": "Office",
+    "description": "Application to be submitted to the Assistant Agricultural officer at the Village Level.",
+    "chunk_ids": [
+      "chunk-0006",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0022",
+      "chunk-0032",
+      "chunk-0036",
+      "chunk-0041",
+      "chunk-0048",
+      "chunk-0052",
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Agricultural Officer / Deputy Agricultural Officer",
+    "type": "Office",
+    "description": "The office where applications for the scheme are to be submitted at the block level.",
+    "chunk_ids": [
+      "chunk-0006",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0032",
+      "chunk-0036",
+      "chunk-0041",
+      "chunk-0052",
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Assistant Director of Agriculture",
+    "type": "Office",
+    "description": "Application to be submitted to the Assistant Director of Agriculture at the Block Level.",
+    "chunk_ids": [
+      "chunk-0006",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0032",
+      "chunk-0033",
+      "chunk-0036",
+      "chunk-0041",
+      "chunk-0048",
+      "chunk-0052",
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Joint Director of Agriculture",
+    "type": "Office",
+    "description": "The office where applications for the scheme are to be submitted at the district level.",
+    "chunk_ids": [
+      "chunk-0006",
+      "chunk-0011",
+      "chunk-0012",
+      "chunk-0022",
+      "chunk-0032",
+      "chunk-0036",
+      "chunk-0041",
+      "chunk-0048",
+      "chunk-0052",
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Age From",
+    "type": "EligibilityCriterion",
+    "description": "A criterion for eligibility under the Micro/Small Enterprises Funding Scheme.",
+    "chunk_ids": [
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0020",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0031",
+      "chunk-0035",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0044",
+      "chunk-0049",
+      "chunk-0053",
+      "chunk-0055"
+    ]
+  },
+  {
+    "name": "Age To",
+    "type": "EligibilityCriterion",
+    "description": "A criterion for eligibility under the Micro/Small Enterprises Funding Scheme.",
+    "chunk_ids": [
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0020",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0031",
+      "chunk-0035",
+      "chunk-0037",
+      "chunk-0038",
+      "chunk-0044",
+      "chunk-0049",
+      "chunk-0053",
+      "chunk-0055"
+    ]
+  },
+  {
+    "name": "Community",
+    "type": "EligibilityCriterion",
+    "description": "A criterion for eligibility under the Micro/Small Enterprises Funding Scheme.",
+    "chunk_ids": [
+      "chunk-0008",
+      "chunk-0009",
+      "chunk-0020",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0031",
+      "chunk-0035",
+      "chunk-0038",
+      "chunk-0044",
+      "chunk-0049",
+      "chunk-0053",
+      "chunk-0055"
+    ]
+  },
+  {
+    "name": "Incentives",
+    "type": "Benefit",
+    "description": "Farmers receive incentives for approved infrastructure items.",
+    "chunk_ids": [
+      "chunk-0009",
+      "chunk-0023",
+      "chunk-0042",
+      "chunk-0057"
+    ]
+  },
+  {
+    "name": "SIPCOT",
+    "type": "Office",
+    "description": "To apply for the scheme, one must go to SIPCOT.",
+    "chunk_ids": [
+      "chunk-0009",
+      "chunk-0023"
+    ]
+  },
+  {
+    "name": "SC/ST 24%, Farm Women 20%",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for beneficiaries of the scheme.",
+    "chunk_ids": [
+      "chunk-0010",
+      "chunk-0015"
+    ]
+  },
+  {
+    "name": "24% flow to SC/ST farmers",
+    "type": "EligibilityCriterion",
+    "description": "A specific eligibility criterion ensuring support for SC/ST farmers.",
+    "chunk_ids": [
+      "chunk-0013"
+    ]
+  },
+  {
+    "name": "20% flow to women farmers/ women groups",
+    "type": "EligibilityCriterion",
+    "description": "A specific eligibility criterion ensuring support for women farmers.",
+    "chunk_ids": [
+      "chunk-0013",
+      "chunk-0054"
+    ]
+  },
+  {
+    "name": "Manufacturers",
+    "type": "BeneficiaryGroup",
+    "description": "Beneficiaries of the Special capital subsidy for thrust sector enterprises scheme.",
+    "chunk_ids": [
+      "chunk-0014",
+      "chunk-0017",
+      "chunk-0023",
+      "chunk-0025",
+      "chunk-0028",
+      "chunk-0030",
+      "chunk-0031",
+      "chunk-0040",
+      "chunk-0042",
+      "chunk-0043",
+      "chunk-0044",
+      "chunk-0045",
+      "chunk-0046",
+      "chunk-0049",
+      "chunk-0051",
+      "chunk-0053",
+      "chunk-0055",
+      "chunk-0057"
+    ]
+  },
+  {
+    "name": "50% of the project cost",
+    "type": "EligibilityCriterion",
+    "description": "The funding pattern for the Technology Development Fund scheme.",
+    "chunk_ids": [
+      "chunk-0014"
+    ]
+  },
+  {
+    "name": "Rs.5/-",
+    "type": "Benefit",
+    "description": "Fee for Macro and Micro nutrient testing to avail the Soil Health card.",
+    "chunk_ids": [
+      "chunk-0016"
+    ]
+  },
+  {
+    "name": "50% of stamp duty and registration charges",
+    "type": "Benefit",
+    "description": "Incentives provided to beneficiaries.",
+    "chunk_ids": [
+      "chunk-0017"
+    ]
+  },
+  {
+    "name": "All new Micro and Small Enterprises",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criterion for the scheme.",
+    "chunk_ids": [
+      "chunk-0017"
+    ]
+  },
+  {
+    "name": "Rs.15000 per batch of 50 farmers",
+    "type": "Benefit",
+    "description": "The funding provision for the scheme.",
+    "chunk_ids": [
+      "chunk-0018"
+    ]
+  },
+  {
+    "name": "Subsidy of 1000 per quintal",
+    "type": "Benefit",
+    "description": "Subsidy for production of Foundation and Certified Seeds.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "50% of the cost of seed (maximum ` 1200/- per quintal)",
+    "type": "Benefit",
+    "description": "Subsidy for distribution of Certified seeds.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "50% subsidy on the cost of inputs with maximum limit per Demonstration",
+    "type": "Benefit",
+    "description": "Subsidy for Compact Block Demonstration of 5 Ha. each.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "A subsidy of 50% on the cost (maximum ` 100/- per ha)",
+    "type": "Benefit",
+    "description": "Subsidy for distribution of Rhizobium Packets.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "Provision of ` 22680/- towards the cost of inputs",
+    "type": "Benefit",
+    "description": "Funding for organizing Integrated Pest Management Demonstration of 10 ha each.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "50% of the cost of material plus transport charges (maximum ` 750/- per ha)",
+    "type": "Benefit",
+    "description": "Subsidy for distribution of Gypsum.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "Village Level Assistant Agricultural officer",
+    "type": "Office",
+    "description": "Office where applications can be made at the village level.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "Block Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture",
+    "type": "Office",
+    "description": "Offices where applications can be made at the block level.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "District Level Joint Director of Agriculture",
+    "type": "Office",
+    "description": "Office where applications can be made at the district level.",
+    "chunk_ids": [
+      "chunk-0020"
+    ]
+  },
+  {
+    "name": "Distribution of Plant Protection Equipment",
+    "type": "Scheme",
+    "description": "50% subsidy in the cost of equipment for manually operated sprayers (maximum ` 800/-) and power operated sprayers (maximum ` 2000/-).",
+    "chunk_ids": [
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "Training of Farmers on Oilseeds Production Technologies",
+    "type": "Scheme",
+    "description": "A provision of ` 15000/- per batch of 50 farmers towards incidental charges.",
+    "chunk_ids": [
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "Distribution of Bio-Pesticides",
+    "type": "Scheme",
+    "description": "50% Subsidy (maximum ` 250/Ha.)",
+    "chunk_ids": [
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "Distribution of Weedicides",
+    "type": "Scheme",
+    "description": "50% Subsidy (maximum ` 500/Ha).",
+    "chunk_ids": [
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "Pipes carrying water from source to field",
+    "type": "Scheme",
+    "description": "A subsidy of 50% in the cost or maximum of ` 15,000 whichever is less for water carrying pipes up to 800 meters.",
+    "chunk_ids": [
+      "chunk-0021",
+      "chunk-0048"
+    ]
+  },
+  {
+    "name": "Combined Nutrient Spray for groundnut",
+    "type": "Scheme",
+    "description": "A subsidy of ` 200/- per ha for spraying of nutrient mixture of DAP, Ammonium Sulphate and Borax.",
+    "chunk_ids": [
+      "chunk-0021"
+    ]
+  },
+  {
+    "name": "5 per kg of certified paddy seeds",
+    "type": "Benefit",
+    "description": "The benefit provided under the Quality Paddy seed Distribution scheme.",
+    "chunk_ids": [
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "Village Level",
+    "type": "Office",
+    "description": "Where to apply for the Quality Paddy seed Distribution scheme at the village level.",
+    "chunk_ids": [
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "Block Level",
+    "type": "Office",
+    "description": "Where to apply for the Quality Paddy seed Distribution scheme at the block level.",
+    "chunk_ids": [
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture",
+    "type": "Office",
+    "description": "Offices involved in the Quality Paddy seed Distribution scheme at the block level.",
+    "chunk_ids": [
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "District Level",
+    "type": "Office",
+    "description": "Where to apply for the Quality Paddy seed Distribution scheme at the district level.",
+    "chunk_ids": [
+      "chunk-0022"
+    ]
+  },
+  {
+    "name": "20% of the area",
+    "type": "EligibilityCriterion",
+    "description": "Quantum of incentives is 20% of the area.",
+    "chunk_ids": [
+      "chunk-0023"
+    ]
+  },
+  {
+    "name": "Grants",
+    "type": "Benefit",
+    "description": "Type of benefit provided under the Distribution of Minikits scheme.",
+    "chunk_ids": [
+      "chunk-0024",
+      "chunk-0029",
+      "chunk-0047"
+    ]
+  },
+  {
+    "name": "District Collector",
+    "type": "Office",
+    "description": "The office where applications for the scheme can be submitted.",
+    "chunk_ids": [
+      "chunk-0025",
+      "chunk-0031",
+      "chunk-0045",
+      "chunk-0057"
+    ]
+  },
+  {
+    "name": "Rs.1000 subsidy per quintal",
+    "type": "Benefit",
+    "description": "The financial benefit provided under the Production of Certified Seeds scheme.",
+    "chunk_ids": [
+      "chunk-0026"
+    ]
+  },
+  {
+    "name": "Income criteria",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for the scheme based on income.",
+    "chunk_ids": [
+      "chunk-0026"
+    ]
+  },
+  {
+    "name": "Age criteria",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for the scheme based on age.",
+    "chunk_ids": [
+      "chunk-0026"
+    ]
+  },
+  {
+    "name": "Community criteria",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for the scheme based on community.",
+    "chunk_ids": [
+      "chunk-0026"
+    ]
+  },
+  {
+    "name": "Rs.4000/-",
+    "type": "Benefit",
+    "description": "Financial assistance provided for the demonstration and land coverage.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Farmers who produce and supply Foundation and Certified Class seeds",
+    "type": "EligibilityCriterion",
+    "description": "Eligibility criteria for beneficiaries to avail of the benefit.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Application to Assistant Agricultural officer at the Village Level",
+    "type": "Office",
+    "description": "Where to submit the application for the scheme.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Application to Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "type": "Office",
+    "description": "Where to submit the application for the scheme.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Application to The Assistant Director of Agriculture at the Block Level",
+    "type": "Office",
+    "description": "Where to submit the application for the scheme.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Application to The Joint Director of Agriculture at the District Level",
+    "type": "Office",
+    "description": "Where to submit the application for the scheme.",
+    "chunk_ids": [
+      "chunk-0027"
+    ]
+  },
+  {
+    "name": "Within one year from the Date of commencement of Production",
+    "type": "EligibilityCriterion",
+    "description": "Timeframe to avail the benefits of the scheme.",
+    "chunk_ids": [
+      "chunk-0028"
+    ]
+  },
+  {
+    "name": "50% rebate on stamp duty and registration charges",
+    "type": "Benefit",
+    "description": "The benefit provided under the scheme.",
+    "chunk_ids": [
+      "chunk-0030"
+    ]
+  },
+  {
+    "name": "To apply to SIPCOT",
+    "type": "Office",
+    "description": "Where to apply for the scheme.",
+    "chunk_ids": [
+      "chunk-0030"
+    ]
+  },
+  {
+    "name": "SC/ST seed growers",
+    "type": "BeneficiaryGroup",
+    "description": "A specific group of farmers eligible for separate allocation under the scheme.",
+    "chunk_ids": [
+      "chunk-0032",
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Department of Agriculture",
+    "type": "Department",
+    "description": "The department responsible for supplying seeds and overseeing agricultural practices.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Farm women groups",
+    "type": "BeneficiaryGroup",
+    "description": "Groups of women engaged in farming.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Farmers Interest Groups",
+    "type": "BeneficiaryGroup",
+    "description": "Groups representing the interests of farmers.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Certification Tag",
+    "type": "Benefit",
+    "description": "A tag issued to certify the quality of seeds supplied.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Civil Supplies Department",
+    "type": "Department",
+    "description": "The department that declares the Minimum Support Price for seeds.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Minimum Support Price",
+    "type": "Benefit",
+    "description": "The price at which farmers are initially paid for their seeds.",
+    "chunk_ids": [
+      "chunk-0033"
+    ]
+  },
+  {
+    "name": "Seed Certification Officer",
+    "type": "Office",
+    "description": "The officer responsible for drawing samples to test seed quality.",
+    "chunk_ids": [
+      "chunk-0034"
+    ]
+  },
+  {
+    "name": "Seed Testing Lab",
+    "type": "Office",
+    "description": "The lab where seed samples are sent for quality testing.",
+    "chunk_ids": [
+      "chunk-0034"
+    ]
+  },
+  {
+    "name": "Procurement price",
+    "type": "Benefit",
+    "description": "Farmers will be paid the cost for seeds as per the fixed Procurement price.",
+    "chunk_ids": [
+      "chunk-0034"
+    ]
+  },
+  {
+    "name": "90% of the cost difference",
+    "type": "Benefit",
+    "description": "Farmers will be paid the difference of cost between the full cost eligible and the amount of advance paid.",
+    "chunk_ids": [
+      "chunk-0034"
+    ]
+  },
+  {
+    "name": "On participation in the Tender",
+    "type": "RequiredDocument",
+    "description": "How to avail the benefits of the Waiver of Earnest Money Deposit scheme.",
+    "chunk_ids": [
+      "chunk-0035",
+      "chunk-0038"
+    ]
+  },
+  {
+    "name": "Rs. 5000",
+    "type": "Benefit",
+    "description": "Financial assistance provided per training for farmers.",
+    "chunk_ids": [
+      "chunk-0036"
+    ]
+  },
+  {
+    "name": "Chairman / District Collector",
+    "type": "Office",
+    "description": "One of the offices to apply for the scheme.",
+    "chunk_ids": [
+      "chunk-0037",
+      "chunk-0050"
+    ]
+  },
+  {
+    "name": "Project Officer /Joint Director of Agriculture",
+    "type": "Office",
+    "description": "Another office to apply for the scheme.",
+    "chunk_ids": [
+      "chunk-0037",
+      "chunk-0050"
+    ]
+  },
+  {
+    "name": "Chief Executive Officer",
+    "type": "Office",
+    "description": "State Level Nodal Agency office in Chennai for scheme application.",
+    "chunk_ids": [
+      "chunk-0037",
+      "chunk-0050"
+    ]
+  },
+  {
+    "name": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "type": "Scheme",
+    "description": "A scheme that waives the earnest money deposit for farmers participating in tenders.",
+    "chunk_ids": [
+      "chunk-0038"
+    ]
+  },
+  {
+    "name": "Distribution of Certified Seeds of maize",
+    "type": "Scheme",
+    "description": "Subsidy scheme for maize growing farmers providing 50% of the cost of the seed subject to a maximum of Rs.1200 per Quintal.",
+    "chunk_ids": [
+      "chunk-0039"
+    ]
+  },
+  {
+    "name": "Subsidy on the cost of Patent Registration in India or abroad",
+    "type": "Scheme",
+    "description": "Subsidy on the cost of Patent Registration in India or abroad.",
+    "chunk_ids": [
+      "chunk-0040"
+    ]
+  },
+  {
+    "name": "50% on the cost of filing Patent Registration application",
+    "type": "Benefit",
+    "description": "Subsidy amount provided for Patent Registration.",
+    "chunk_ids": [
+      "chunk-0040"
+    ]
+  },
+  {
+    "name": "Within 6 months from the date of receipt of Patent Registration",
+    "type": "EligibilityCriterion",
+    "description": "Timeframe to avail the subsidy.",
+    "chunk_ids": [
+      "chunk-0040"
+    ]
+  },
+  {
+    "name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "type": "Scheme",
+    "description": "A scheme providing incentives for micro enterprises in TANSIDCO Industrial Estates.",
+    "chunk_ids": [
+      "chunk-0042"
+    ]
+  },
+  {
+    "name": "To apply to SIDCO",
+    "type": "Office",
+    "description": "Where to apply for the Reservation for Micro Enterprises in TANSIDCO Industrial Estates scheme.",
+    "chunk_ids": [
+      "chunk-0042"
+    ]
+  },
+  {
+    "name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+    "type": "Scheme",
+    "description": "50% reimbursement on hall rent for MSME exhibitions.",
+    "chunk_ids": [
+      "chunk-0043"
+    ]
+  },
+  {
+    "name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "type": "Scheme",
+    "description": "A scheme providing term loans for micro and small enterprises.",
+    "chunk_ids": [
+      "chunk-0044"
+    ]
+  },
+  {
+    "name": "3% of the interest on term loan",
+    "type": "Benefit",
+    "description": "The incentive provided under the Micro/Small Enterprises Funding Scheme.",
+    "chunk_ids": [
+      "chunk-0044",
+      "chunk-0049",
+      "chunk-0053"
+    ]
+  },
+  {
+    "name": "Financial institutions",
+    "type": "Office",
+    "description": "Where to avail the benefits of the Micro/Small Enterprises Funding Scheme.",
+    "chunk_ids": [
+      "chunk-0044",
+      "chunk-0049",
+      "chunk-0053",
+      "chunk-0055"
+    ]
+  },
+  {
+    "name": "Low Tension power tariff subsidy",
+    "type": "Scheme",
+    "description": "Subsidy on power consumption charges for 36 months.",
+    "chunk_ids": [
+      "chunk-0045"
+    ]
+  },
+  {
+    "name": "Eligibility Certificate",
+    "type": "RequiredDocument",
+    "description": "Document needed for issue within three months from the date of commencement.",
+    "chunk_ids": [
+      "chunk-0045"
+    ]
+  },
+  {
+    "name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "type": "Scheme",
+    "description": "Subsidy on the cost of Trade Mark Registration in India or abroad.",
+    "chunk_ids": [
+      "chunk-0046"
+    ]
+  },
+  {
+    "name": "50% on the cost of filing Trade Mark Registration application",
+    "type": "Benefit",
+    "description": "Subsidy amount provided for Trade Mark Registration.",
+    "chunk_ids": [
+      "chunk-0046"
+    ]
+  },
+  {
+    "name": "Within 6 months from the date of receipt of Trade Mark registration",
+    "type": "EligibilityCriterion",
+    "description": "Time frame to avail the subsidy.",
+    "chunk_ids": [
+      "chunk-0046"
+    ]
+  },
+  {
+    "name": "Farmers Interest Group (FIG)",
+    "type": "Scheme",
+    "description": "A scheme providing assistance to farmers through grants.",
+    "chunk_ids": [
+      "chunk-0047"
+    ]
+  },
+  {
+    "name": "Agricultural Officer",
+    "type": "Office",
+    "description": "Application to be submitted to the Agricultural Officer at the Block Level.",
+    "chunk_ids": [
+      "chunk-0048"
+    ]
+  },
+  {
+    "name": "Deputy Agricultural Officer",
+    "type": "Office",
+    "description": "Application to be submitted to the Deputy Agricultural Officer at the Block Level.",
+    "chunk_ids": [
+      "chunk-0048"
+    ]
+  },
+  {
+    "name": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "type": "Scheme",
+    "description": "A scheme providing term loans for technology upgradation and modernisation.",
+    "chunk_ids": [
+      "chunk-0049"
+    ]
+  },
+  {
+    "name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "type": "Scheme",
+    "description": "Skill Development training Schemes for the benefit of educated unemployed youth and Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises.",
+    "chunk_ids": [
+      "chunk-0051"
+    ]
+  },
+  {
+    "name": "Reimbursement upto 50% of the tuition fees",
+    "type": "Benefit",
+    "description": "Financial benefit provided to beneficiaries.",
+    "chunk_ids": [
+      "chunk-0051"
+    ]
+  },
+  {
+    "name": "Educated unemployed youth",
+    "type": "EligibilityCriterion",
+    "description": "Target group for the Skill Development training Schemes.",
+    "chunk_ids": [
+      "chunk-0051"
+    ]
+  },
+  {
+    "name": "Micro, Small and Medium Manufacturing Enterprises",
+    "type": "EligibilityCriterion",
+    "description": "Target group for the Skill Upgradation training Schemes.",
+    "chunk_ids": [
+      "chunk-0051"
+    ]
+  },
+  {
+    "name": "Micro Nutrient spray",
+    "type": "Scheme",
+    "description": "A scheme providing a subsidy for micro nutrient spray to farmers.",
+    "chunk_ids": [
+      "chunk-0052"
+    ]
+  },
+  {
+    "name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "type": "Scheme",
+    "description": "A scheme providing term loans with a 3% interest subsidy.",
+    "chunk_ids": [
+      "chunk-0053"
+    ]
+  },
+  {
+    "name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "type": "Scheme",
+    "description": "Scheme for farmers to visit research stations in Karnataka.",
+    "chunk_ids": [
+      "chunk-0054"
+    ]
+  },
+  {
+    "name": "Rs.1,12,500 per batch of 50 farmers for 3 days",
+    "type": "Benefit",
+    "description": "Funding provided for each batch of farmers.",
+    "chunk_ids": [
+      "chunk-0054"
+    ]
+  },
+  {
+    "name": "24% flow to SC/ST farmers will be ensured",
+    "type": "EligibilityCriterion",
+    "description": "Specific eligibility criterion for SC/ST farmers.",
+    "chunk_ids": [
+      "chunk-0054"
+    ]
+  },
+  {
+    "name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "type": "Scheme",
+    "description": "Term loan for ISO Certification/R&D with 3% interest subsidy.",
+    "chunk_ids": [
+      "chunk-0055"
+    ]
+  },
+  {
+    "name": "Rs. 17,000",
+    "type": "Benefit",
+    "description": "Grants provided for the scheme.",
+    "chunk_ids": [
+      "chunk-0056"
+    ]
+  },
+  {
+    "name": "Stamp duty exemption on mortgaged and pledged documents",
+    "type": "Scheme",
+    "description": "A scheme providing exemption from stamp duty on mortgaged and pledged documents.",
+    "chunk_ids": [
+      "chunk-0057"
+    ]
+  },
+  {
+    "name": "Eligibility Certificate (EC)",
+    "type": "RequiredDocument",
+    "description": "Document required to avail the benefits of the scheme.",
+    "chunk_ids": [
+      "chunk-0057"
+    ]
+  },
+  {
+    "name": "Distribution of Gypsum - Oil Seeds",
+    "type": "Scheme",
+    "description": "A scheme providing subsidy for gypsum used in oil seeds cultivation.",
+    "chunk_ids": [
+      "chunk-0058"
+    ]
+  },
+  {
+    "name": "Production of Certified Seeds of Maize",
+    "type": "Scheme",
+    "description": "Subsidy for maize growing farmers in specified districts.",
+    "chunk_ids": [
+      "chunk-0059"
+    ]
+  }
+]

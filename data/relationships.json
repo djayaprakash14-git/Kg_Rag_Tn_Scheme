@@ -1,0 +1,3570 @@
+[
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Training to Farmers",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Foundation and Certified Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Nuclear Poly Hedrosis Virus",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Rhizobium Packets - Oilseeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Livelihood activities for asset less persons-2012",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Foundation Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Gypsum",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of manually operated Plant Protection Equipment",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Pipes carrying water from source to field - Pulses ISPOM",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Rhizobium",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Soil Health card",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Training of Farmers on Pulses Production Technologies",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Certified seeds - Oil Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Quality Paddy seed Distribution",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Organizing Block Demonstration through Department and also through TNAU",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Generator subsidy",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Certified Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Special capital subsidy for thrust sector enterprises",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Minikits at free of cost",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Farmers Training",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0000"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Certified Seeds of maize",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers Interest Group (FIG)",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers Interest Group (FIG)",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Skill Development Training Schemes",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0001"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Training to Farmers",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Small/Marginal farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.300 per farmer for 2 days",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Training to Farmers",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0004"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Foundation and Certified Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.1000 per quintal",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Farmers producing and supplying Foundation and Certified Class seeds",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Production of Foundation and Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0005"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Nuclear Poly Hedrosis Virus",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Distribution of Nuclear Poly Hedrosis Virus",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0006"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Rhizobium Packets - Oilseeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Distribution of Rhizobium Packets - Oilseeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0007"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Livelihood activities for asset less persons-2012",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Livelihood activities for asset less persons-2012",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0008"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Incentives",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Infrastructure subsidy for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "SIPCOT",
+    "target_type": "Office",
+    "chunk_id": "chunk-0009"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Foundation Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "SC/ST 24%, Farm Women 20%",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Production of Foundation Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0010"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Gypsum",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0011"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of manually operated Plant Protection Equipment",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0012"
+  },
+  {
+    "source": "Distribution of manually operated Plant Protection Equipment",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0012"
+  },
+  {
+    "source": "Distribution of manually operated Plant Protection Equipment",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0012"
+  },
+  {
+    "source": "Distribution of manually operated Plant Protection Equipment",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0012"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "24% flow to SC/ST farmers",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "20% flow to women farmers/ women groups",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Pipes carrying water from source to field - Pulses ISPOM",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0013"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0014"
+  },
+  {
+    "source": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0014"
+  },
+  {
+    "source": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0014"
+  },
+  {
+    "source": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "50% of the project cost",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0014"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Rhizobium",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "SC/ST 24%, Farm Women 20%",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Distribution of Rhizobium",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0015"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Soil Health card",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0016"
+  },
+  {
+    "source": "Distribution of Soil Health card",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0016"
+  },
+  {
+    "source": "Distribution of Soil Health card",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0016"
+  },
+  {
+    "source": "Distribution of Soil Health card",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.5/-",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0016"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0017"
+  },
+  {
+    "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0017"
+  },
+  {
+    "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% of stamp duty and registration charges",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0017"
+  },
+  {
+    "source": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "All new Micro and Small Enterprises",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0017"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Training of Farmers on Pulses Production Technologies",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.15000 per batch of 50 farmers",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Training of Farmers on Pulses Production Technologies",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0018"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Certified seeds - Oil Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Distribution of Certified seeds - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0019"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy of 1000 per quintal",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% of the cost of seed (maximum ` 1200/- per quintal)",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% subsidy on the cost of inputs with maximum limit per Demonstration",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "A subsidy of 50% on the cost (maximum ` 100/- per ha)",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Provision of ` 22680/- towards the cost of inputs",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% of the cost of material plus transport charges (maximum ` 750/- per ha)",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Village Level Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Block Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Level Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0020"
+  },
+  {
+    "source": "Distribution of Gypsum",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% of the cost of material plus transport charges (maximum ` 750/- per ha)",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0021"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Quality Paddy seed Distribution",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "5 per kg of certified paddy seeds",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Quality Paddy seed Distribution",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0022"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0023"
+  },
+  {
+    "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0023"
+  },
+  {
+    "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Incentives",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0023"
+  },
+  {
+    "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "20% of the area",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0023"
+  },
+  {
+    "source": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "SIPCOT",
+    "target_type": "Office",
+    "chunk_id": "chunk-0023"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Organizing Block Demonstration through Department and also through TNAU",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Grants",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Small/Marginal farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Organizing Block Demonstration through Department and also through TNAU",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0024"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Generator subsidy",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Generator subsidy",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0025"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Certified Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.1000 subsidy per quintal",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income criteria",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age criteria",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community criteria",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Production of Certified Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0026"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.4000/-",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Farmers who produce and supply Foundation and Certified Class seeds",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Application to Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Application to Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Application to The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Application to The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0027"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Special capital subsidy for thrust sector enterprises",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Special capital subsidy for thrust sector enterprises",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Within one year from the Date of commencement of Production",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0028"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Minikits at free of cost",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Grants",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Small/Marginal farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Distribution of Minikits at free of cost",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0029"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0030"
+  },
+  {
+    "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0030"
+  },
+  {
+    "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% rebate on stamp duty and registration charges",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0030"
+  },
+  {
+    "source": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "To apply to SIPCOT",
+    "target_type": "Office",
+    "chunk_id": "chunk-0030"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Unemployed Youth Employment Generation Programme (UYEGP)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0031"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST seed growers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0032"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Price Preference for Micro and Small Enterprises in Government purchases",
+    "source_type": "Scheme",
+    "relation": "REQUIRES_DOCUMENT",
+    "target": "On participation in the Tender",
+    "target_type": "RequiredDocument",
+    "chunk_id": "chunk-0035"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Farmers Training",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs. 5000",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Farmers Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0036"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Chairman / District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Project Officer /Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Farm Production System and micro enterprises - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Chief Executive Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0037"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Waiver of Earnest Money Deposit for participation in Tenders",
+    "source_type": "Scheme",
+    "relation": "REQUIRES_DOCUMENT",
+    "target": "On participation in the Tender",
+    "target_type": "RequiredDocument",
+    "chunk_id": "chunk-0038"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Certified Seeds of maize",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Small/Marginal farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Distribution of Certified Seeds of maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0039"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Subsidy on the cost of Patent Registration in India or abroad",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0040"
+  },
+  {
+    "source": "Subsidy on the cost of Patent Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0040"
+  },
+  {
+    "source": "Subsidy on the cost of Patent Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% on the cost of filing Patent Registration application",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0040"
+  },
+  {
+    "source": "Subsidy on the cost of Patent Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Within 6 months from the date of receipt of Patent Registration",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0040"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Organizing Block Demonstration",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Organizing Block Demonstration",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0041"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0042"
+  },
+  {
+    "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0042"
+  },
+  {
+    "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Incentives",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0042"
+  },
+  {
+    "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0042"
+  },
+  {
+    "source": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "To apply to SIDCO",
+    "target_type": "Office",
+    "chunk_id": "chunk-0042"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0043"
+  },
+  {
+    "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0043"
+  },
+  {
+    "source": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0043"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "3% of the interest on term loan",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Financial institutions",
+    "target_type": "Office",
+    "chunk_id": "chunk-0044"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Low Tension power tariff subsidy",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Low Tension power tariff subsidy",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Low Tension power tariff subsidy",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Low Tension power tariff subsidy",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Low Tension power tariff subsidy",
+    "source_type": "Scheme",
+    "relation": "REQUIRES_DOCUMENT",
+    "target": "Eligibility Certificate",
+    "target_type": "RequiredDocument",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Low Tension power tariff subsidy",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0045"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0046"
+  },
+  {
+    "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0046"
+  },
+  {
+    "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "50% on the cost of filing Trade Mark Registration application",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0046"
+  },
+  {
+    "source": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Within 6 months from the date of receipt of Trade Mark registration",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0046"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Farmers Interest Group (FIG)",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Grants",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Farmers Interest Group (FIG)",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0047"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Pipes carrying water from source to field",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Pipes carrying water from source to field",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0048"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "3% of the interest on term loan",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Term loan obtained for Technology upgradation / modernisation schemes",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Financial institutions",
+    "target_type": "Office",
+    "chunk_id": "chunk-0049"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Chairman / District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Project Officer /Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Livelihood activities for asset less persons - Sponsored By State Govt",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Chief Executive Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0050"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0051"
+  },
+  {
+    "source": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0051"
+  },
+  {
+    "source": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Reimbursement upto 50% of the tuition fees",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0051"
+  },
+  {
+    "source": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Educated unemployed youth",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0051"
+  },
+  {
+    "source": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Micro, Small and Medium Manufacturing Enterprises",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0051"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Micro Nutrient spray",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Micro Nutrient spray",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0052"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "3% of the interest on term loan",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Financial institutions",
+    "target_type": "Office",
+    "chunk_id": "chunk-0053"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.1,12,500 per batch of 50 farmers for 3 days",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "24% flow to SC/ST farmers will be ensured",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "20% flow to women farmers/ women groups",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0054"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age From",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Age To",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Community",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Financial institutions",
+    "target_type": "Office",
+    "chunk_id": "chunk-0055"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Integrated Pest Management Demonstration cum Training",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs. 17,000",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer",
+    "target_type": "Office",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Integrated Pest Management Demonstration cum Training",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Joint Director of Agriculture",
+    "target_type": "Office",
+    "chunk_id": "chunk-0056"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Stamp duty exemption on mortgaged and pledged documents",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Stamp duty exemption on mortgaged and pledged documents",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Manufacturers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Stamp duty exemption on mortgaged and pledged documents",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Incentives",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Stamp duty exemption on mortgaged and pledged documents",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Stamp duty exemption on mortgaged and pledged documents",
+    "source_type": "Scheme",
+    "relation": "REQUIRES_DOCUMENT",
+    "target": "Eligibility Certificate (EC)",
+    "target_type": "RequiredDocument",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Stamp duty exemption on mortgaged and pledged documents",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "District Collector",
+    "target_type": "Office",
+    "chunk_id": "chunk-0057"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Distribution of Gypsum - Oil Seeds",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Subsidy",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Distribution of Gypsum - Oil Seeds",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0058"
+  },
+  {
+    "source": "Agriculture - Farmers Welfare Department",
+    "source_type": "Department",
+    "relation": "IMPLEMENTS",
+    "target": "Production of Certified Seeds of Maize",
+    "target_type": "Scheme",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "PROVIDES",
+    "target": "Rs.1000 per quintal",
+    "target_type": "Benefit",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "HAS_ELIGIBILITY",
+    "target": "Income",
+    "target_type": "EligibilityCriterion",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Assistant Agricultural officer at the Village Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Assistant Director of Agriculture at the Block Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "APPLY_AT",
+    "target": "The Joint Director of Agriculture at the District Level",
+    "target_type": "Office",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Small/Marginal farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "SC/ST farmers",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0059"
+  },
+  {
+    "source": "Production of Certified Seeds of Maize",
+    "source_type": "Scheme",
+    "relation": "TARGETS",
+    "target": "Women farmers/women groups",
+    "target_type": "BeneficiaryGroup",
+    "chunk_id": "chunk-0059"
+  }
+]
